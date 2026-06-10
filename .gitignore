@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.vite/
+artifacts/
+release/
+backend-java/out/
+*.class
+*.tsbuildinfo
+vite.config.d.ts
+vite.config.js
+*.log
+.DS_Store
